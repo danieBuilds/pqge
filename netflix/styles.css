@@ -1,0 +1,211 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    background:  #141414;
+    color: white;
+}
+.main{
+    background:linear-gradient(180deg, #390505, #000000, #e02323);
+    color: tomato;
+    height: 80vh;
+    clip-path: ellipse(100% 100% at 50% 0%);
+    margin:0;
+}
+.header{
+    margin: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+.header button{
+    width: 7rem;
+    height: 2rem;
+    border-radius: 0.5rem;
+    margin: 1.5rem 1rem;
+    
+}.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    flex-direction: column;
+    margin: 0rem;
+    top: 0%;
+}
+.content p{
+    font-size: 1rem;
+    text-align: center;
+    color: white;
+    margin: 0%;
+}
+.content h1{
+    font-size: 2rem;
+    text-align: center;
+    color: white;
+    margin: 1rem 0rem;
+}
+form{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0%;
+    gap: 2rem;
+    margin-top: 0;
+}
+form input[type="email"]{
+    width: 15rem;
+    height: 2rem;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    border: none;
+    background-color: #333333;
+    color: white;
+}
+.fa-solid{
+    color: white;
+    font-size: 1rem;
+    margin-left: 0.7rem;
+}
+form button{
+    width: 10rem;
+    height: 3rem;
+    font-weight: bold;
+    font-size: large;
+}
+button{
+    background-color: #e50914;
+    border: none;
+    border-radius: 0.5rem;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+button:hover{
+    background-color: #540408;
+    color: white;
+}
+p{
+    font-size: 2.5em;
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(1fr 1fr);
+    gap: 2rem;
+    padding: 2rem;
+    background-color: #141414;
+}
+.card {
+    background: linear-gradient(130deg, #020202, #442727, #f70101);
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    color: white;
+    max-width: 70vw;
+    height: auto;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    justify-self: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.card h3 {
+    font-size: 2.5em;
+    margin: 0.5rem 0;
+}
+
+.card p {
+    font-size: 1em;
+    color: #ccc;
+    margin: 0.5rem 0;
+}
+
+.card button {
+    margin-top: 1rem;
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1em;
+}
+.searchSection{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0%;
+    gap: 2rem;
+    margin-bottom: 15rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+
+    span{
+        font-size:calc(1rem + 1vw);
+        text-align: left;
+        color: white;
+        margin: 0%;
+        max-width: 70vw;
+    }
+}
+.searchSection-input{
+    width: 40vw;
+    height: 2rem;
+    border-radius: 0.5rem;
+    padding: 0.8rem;
+    border: none;
+    background-color: #333333;
+    color: white;
+}
+.searchSection-button{
+    width: 10rem;
+    height: 3.5rem;
+    font-weight: bold;
+    font-size: large;
+    background-color: #e50914;
+    border: none;
+    border-radius: 0.5rem;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+footer{
+    background-color: #141414;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 10vw;
+    width: 70vw;
+    line-height: 3rem;
+    height: 100vh;
+    margin: 0rem auto;
+}
+footer a{
+    color: rgb(201, 200, 200);
+    font-size: 1rem;
+    text-decoration: none;
+}
+footer a:hover{
+    color: tomato;
+}
+footer p{
+    font-size: 1rem;
+    margin: 0rem 1rem;
+    color: rgb(201, 200, 200);
+    justify-self: left;
+}
